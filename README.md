@@ -266,26 +266,26 @@ chemical potential `muT` that hits a target density per `μ`.
 ## 9. Form of trial wavefunction
 
 In this script, the trial propagator is constructed from the non-interacting Hamiltonian:
-$$
+$
     \mathbf{B}_T = e^{-\Delta\tau(\mathbf{H}_0+\mu_T\mathbf{I})}
-$$
+$
 The non-interacting Hamiltonian can be diagonalized:
-$$
+$
    \mathbf{H}_0 = \mathbf{U} \boldsymbol{\Lambda} \mathbf{U}^\dagger, \,\,\,\boldsymbol{\Lambda}=\textrm{diag}(\lambda_1,\dots,\lambda_{N_s})
-$$
+$
 which yields,
-$$
+$
     \mathbf{B}_T = \mathbf{U} e^{-\Delta\tau(\boldsymbol{\Lambda}+\mu_T\mathbf{I})} \mathbf{U}^\dagger
-$$
+$
 We include a scale factor $\xi\equiv 0.5(\lambda_\textrm{min}+\lambda_\textrm{max})$, and then write the propagator as,
-$$
+$
     \mathbf{B}_T = \mathbf{V}_L \mathbf{D}_L \mathbf{U}_L,
-$$
+$
 with,
-$$
+$
 \begin{aligned}
     \mathbf{V}_L &= \mathbf{U} \\
     \mathbf{D}_L &= e^{-\Delta\tau(\boldsymbol{\Lambda}+\mu_T\mathbf{I}+\xi)} \\
     \mathbf{U}_L &= \mathbf{U}^\dagger
 \end{aligned}
-$$
+$
